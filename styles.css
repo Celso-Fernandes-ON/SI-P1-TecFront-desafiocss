@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    font-size: 62.5%;
+    --orange:#ff6900;
+}
+body{
+    background-color: #292524;
+    color: aliceblue;
+    font-family: sans-serif;
+    font-size: 1.6rem;
+}
+header{
+    text-align: center;
+    padding-block: 3rem 2rem;
+    display: grid;
+    justify-content: center;
+    h1{
+        font-size: 4.8rem;
+        margin-bottom: 2rem;
+    }
+}
+nav{
+    ul{
+        display: flex;
+        gap: 4rem;
+        list-style: none;
+    }
+}
+a{
+    color: inherit;
+    font-size: 2rem;
+    text-decoration: none;
+}
+a:hover{
+    color: var(--orange);
+}
+main{
+    width: 80rem;
+    margin-inline: auto;
+}
+#wellcome{
+    display: grid;
+    gap: 3.3rem;
+    padding-block: 2rem 4rem;
+    h2{
+        text-align: center;
+        color: var(--orange);
+        font-size: 3.2rem;
+    }
+    p{
+        text-align: justify;
+    }
+}
+#gallery{
+    text-align: center;
+    padding-bottom: 4rem;
+    h2{
+        margin-bottom: 2rem;
+    }
+    div{
+        display: flex;
+        gap: 2rem;
+        justify-content: center;
+        img{
+            width: 10rem;
+            object-fit: cover;
+            border-radius: .8rem;
+
+        }
+    }
+}
+#contacts{
+    width: 40rem;
+    display: flex;
+    flex-direction: column;
+    margin-inline: auto;
+    gap: 2.4rem;
+    padding-bottom: 2rem;
+    form{
+        display: flex;
+        flex-direction: column;
+        label{
+            margin-block: 2rem 1.2rem;
+        }
+    }
+
+}
+input, textarea{
+    background-color: oklch(44.4% 0.011 73.639);
+}
+input, textarea, button{
+    border: none;
+    padding: 1.2rem 1.6rem;
+    border-radius: .8rem;
+    color: inherit;
+    width: 100% ;
+}
+button{
+    margin-top: 3rem;
+    background-color: var(--orange);
+    cursor: pointer;
+}
+button:hover{
+    background-color:#cb5705;
+}
+
+footer{
+    font-size: 1.6rem;
+    color: #b3afad;
+    text-align: center;
+    padding-block: 2rem 4rem;
+    span{
+        color: var(--orange);
+    }
+}
